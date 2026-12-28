@@ -256,8 +256,8 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <rect class="c" x="524" y="98" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:0.812s"><title>1 on 2026-08-11</title></rect>
 <rect class="c" x="524" y="113" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.830s"><title>0 on 2026-08-12</title></rect>
 <rect class="c" x="524" y="128" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.848s"><title>0 on 2026-08-13</title></rect>
-<rect class="c" x="524" y="143" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:0.866s"><title>2 on 2026-08-14</title></rect>
-<rect class="c" x="524" y="158" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:0.884s"><title>2 on 2026-08-15</title></rect>
+<rect class="c" x="524" y="143" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:0.866s"><title>4 on 2026-08-14</title></rect>
+<rect class="c" x="524" y="158" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:0.884s"><title>4 on 2026-08-15</title></rect>
 <rect class="c" x="539" y="68" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.794s"><title>0 on 2026-08-16</title></rect>
 <rect class="c" x="539" y="83" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.812s"><title>0 on 2026-08-17</title></rect>
 <rect class="c" x="539" y="98" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.830s"><title>0 on 2026-08-18</title></rect>
@@ -268,7 +268,7 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <rect class="c" x="554" y="68" width="12" height="12" rx="2.5" fill="#9ccbff" style="animation-delay:0.812s"><title>19 on 2026-08-23</title></rect>
 <rect class="c" x="554" y="83" width="12" height="12" rx="2.5" fill="#9ccbff" style="animation-delay:0.830s"><title>19 on 2026-08-24</title></rect>
 <rect class="c" x="554" y="98" width="12" height="12" rx="2.5" fill="#9ccbff" style="animation-delay:0.848s"><title>29 on 2026-08-25</title></rect>
-<rect class="c" x="554" y="113" width="12" height="12" rx="2.5" fill="#9ccbff" style="animation-delay:0.866s"><title>14 on 2026-08-26</title></rect>
+<rect class="c" x="554" y="113" width="12" height="12" rx="2.5" fill="#9ccbff" style="animation-delay:0.866s"><title>17 on 2026-08-26</title></rect>
 <rect class="c" x="554" y="128" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:0.884s"><title>1 on 2026-08-27</title></rect>
 <rect class="c" x="554" y="143" width="12" height="12" rx="2.5" fill="#9ccbff" style="animation-delay:0.902s"><title>15 on 2026-08-28</title></rect>
 <rect class="c" x="554" y="158" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.920s"><title>0 on 2026-08-29</title></rect>
@@ -278,9 +278,9 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <rect class="c" x="569" y="113" width="12" height="12" rx="2.5" fill="#1758c2" style="animation-delay:0.884s"><title>5 on 2026-09-02</title></rect>
 <rect class="c" x="569" y="128" width="12" height="12" rx="2.5" fill="#2f81f7" style="animation-delay:0.902s"><title>10 on 2026-09-03</title></rect>
 <rect class="c" x="569" y="143" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.920s"><title>0 on 2026-09-04</title></rect>
-<rect class="c" x="569" y="158" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:0.938s"><title>1 on 2026-09-05</title></rect>
+<rect class="c" x="569" y="158" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:0.938s"><title>2 on 2026-09-05</title></rect>
 <rect class="c" x="584" y="68" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.848s"><title>0 on 2026-09-06</title></rect>
-<rect class="c" x="584" y="83" width="12" height="12" rx="2.5" fill="#9ccbff" style="animation-delay:0.866s"><title>12 on 2026-09-07</title></rect>
+<rect class="c" x="584" y="83" width="12" height="12" rx="2.5" fill="#2f81f7" style="animation-delay:0.866s"><title>12 on 2026-09-07</title></rect>
 <rect class="c" x="584" y="98" width="12" height="12" rx="2.5" fill="#1758c2" style="animation-delay:0.884s"><title>6 on 2026-09-08</title></rect>
 <rect class="c" x="584" y="113" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.902s"><title>0 on 2026-09-09</title></rect>
 <rect class="c" x="584" y="128" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:0.920s"><title>0 on 2026-09-10</title></rect>
@@ -388,8 +388,9 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation M
 <rect class="c" x="809" y="83" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:1.136s"><title>1 on 2026-12-21</title></rect>
 <rect class="c" x="809" y="98" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:1.154s"><title>1 on 2026-12-22</title></rect>
 <rect class="c" x="809" y="113" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:1.172s"><title>1 on 2026-12-23</title></rect>
-<rect class="c" x="809" y="128" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:1.190s"><title>1 on 2026-12-24</title></rect>
+<rect class="c" x="809" y="128" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:1.190s"><title>2 on 2026-12-24</title></rect>
 <rect class="c" x="809" y="143" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:1.208s"><title>1 on 2026-12-25</title></rect>
 <rect class="c" x="809" y="158" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:1.226s"><title>1 on 2026-12-26</title></rect>
-<rect class="c" x="824" y="68" width="12" height="12" rx="2.5" fill="#13233d" style="animation-delay:1.136s"><title>0 on 2026-12-27</title></rect><text class="lbl" x="713" y="205" text-anchor="end">Less</text><rect x="721" y="195" width="12" height="12" rx="2.5" fill="#13233d"/><rect x="736" y="195" width="12" height="12" rx="2.5" fill="#0d3a7a"/><rect x="751" y="195" width="12" height="12" rx="2.5" fill="#1758c2"/><rect x="766" y="195" width="12" height="12" rx="2.5" fill="#2f81f7"/><rect x="781" y="195" width="12" height="12" rx="2.5" fill="#9ccbff"/><text class="lbl" x="800" y="205">More</text><text class="st" x="44" y="205"><tspan fill="#58a6ff" font-weight="700">231</tspan><tspan fill="#6b85a8"> contributions</tspan><tspan fill="#2a4a78">  |  </tspan><tspan fill="#58a6ff" font-weight="700">12d</tspan><tspan fill="#6b85a8"> current streak</tspan><tspan fill="#2a4a78">  |  </tspan><tspan fill="#58a6ff" font-weight="700">34d</tspan><tspan fill="#6b85a8"> longest streak</tspan><tspan fill="#2a4a78">  |  </tspan><tspan fill="#58a6ff" font-weight="700">29 on Aug 25</tspan><tspan fill="#6b85a8"> best day</tspan></text>
+<rect class="c" x="824" y="68" width="12" height="12" rx="2.5" fill="#1758c2" style="animation-delay:1.136s"><title>6 on 2026-12-27</title></rect>
+<rect class="c" x="824" y="83" width="12" height="12" rx="2.5" fill="#0d3a7a" style="animation-delay:1.154s"><title>1 on 2026-12-28</title></rect><text class="lbl" x="713" y="205" text-anchor="end">Less</text><rect x="721" y="195" width="12" height="12" rx="2.5" fill="#13233d"/><rect x="736" y="195" width="12" height="12" rx="2.5" fill="#0d3a7a"/><rect x="751" y="195" width="12" height="12" rx="2.5" fill="#1758c2"/><rect x="766" y="195" width="12" height="12" rx="2.5" fill="#2f81f7"/><rect x="781" y="195" width="12" height="12" rx="2.5" fill="#9ccbff"/><text class="lbl" x="800" y="205">More</text><text class="st" x="44" y="205"><tspan fill="#58a6ff" font-weight="700">247</tspan><tspan fill="#6b85a8"> contributions</tspan><tspan fill="#2a4a78">  |  </tspan><tspan fill="#58a6ff" font-weight="700">14d</tspan><tspan fill="#6b85a8"> current streak</tspan><tspan fill="#2a4a78">  |  </tspan><tspan fill="#58a6ff" font-weight="700">34d</tspan><tspan fill="#6b85a8"> longest streak</tspan><tspan fill="#2a4a78">  |  </tspan><tspan fill="#58a6ff" font-weight="700">29 on Aug 25</tspan><tspan fill="#6b85a8"> best day</tspan></text>
 </svg>

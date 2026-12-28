@@ -1,14 +1,14 @@
 {
  "user": "aashvigeddam",
  "stats": {
-  "total": 231,
-  "current_streak": 12,
+  "total": 247,
+  "current_streak": 14,
   "longest_streak": 34,
   "best_day": {
    "date": "2026-08-25",
    "count": 29
   },
-  "active_days": 79
+  "active_days": 81
  },
  "days": [
   {
@@ -1159,12 +1159,12 @@
   {
    "date": "2026-08-14",
    "level": 1,
-   "count": 2
+   "count": 4
   },
   {
    "date": "2026-08-15",
    "level": 1,
-   "count": 2
+   "count": 4
   },
   {
    "date": "2026-08-16",
@@ -1219,7 +1219,7 @@
   {
    "date": "2026-08-26",
    "level": 4,
-   "count": 14
+   "count": 17
   },
   {
    "date": "2026-08-27",
@@ -1269,7 +1269,7 @@
   {
    "date": "2026-09-05",
    "level": 1,
-   "count": 1
+   "count": 2
   },
   {
    "date": "2026-09-06",
@@ -1278,7 +1278,7 @@
   },
   {
    "date": "2026-09-07",
-   "level": 4,
+   "level": 3,
    "count": 12
   },
   {
@@ -1819,7 +1819,7 @@
   {
    "date": "2026-12-24",
    "level": 1,
-   "count": 1
+   "count": 2
   },
   {
    "date": "2026-12-25",
@@ -1833,8 +1833,13 @@
   },
   {
    "date": "2026-12-27",
-   "level": 0,
-   "count": 0
+   "level": 2,
+   "count": 6
+  },
+  {
+   "date": "2026-12-28",
+   "level": 1,
+   "count": 1
   }
  ]
 }
